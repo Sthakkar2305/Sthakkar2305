@@ -1,5 +1,5 @@
 # 💫 About Me:
-i', currently working on my personal project <br>Freelance Web  Developer<br>Master in MERN STCK<br>I'M LOOKING FOR WEB DEVELOPMENT JOB
+I'M, CURRENTLY WORKING ON MY PERSONAL PROJECT <br>Freelance Web  Developer<br>Master in MERN STCK<br>I'M LOOKING FOR WEB DEVELOPMENT JOB
 
 
 ## 🌐 Socials:
